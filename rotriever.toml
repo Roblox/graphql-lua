@@ -9,6 +9,7 @@ authors = [
 	"Olivier Trepanier <otrepanier@roblox.com>",
 ]
 content_root = "src"
+repository = "https://github.com/Roblox/graphql-lua-internal"
 files = ["*", "!**/*.spec.lua", "!**/.robloxrc"]
 
 [config]
